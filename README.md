@@ -1,43 +1,75 @@
-👋 Hi, I'm Rensi Vaghani!
-💻 Full Stack Developer | Web Developer
 
-I am a passionate Full Stack Developer who loves building modern, responsive, and user-friendly web applications. I enjoy learning new technologies and developing real-world projects.
+# 👋 Hi, I'm Rensi Vaghani
 
-🚀 Technical Skills
-🌐 Frontend Development
-HTML5
-CSS3
-JavaScript
-React.js
+### 💻 Full Stack Developer | Web Developer
 
-⚙️ Backend Development
-Node.js
-PHP
-Python
+Welcome to my GitHub profile! I'm a passionate developer who loves building modern, responsive, and user-friendly web applications.
 
-🗄️ Database
-MySQL
-MongoDB
+---
 
-🛠️ Tools & Technologies
-Git
-GitHub
-VS Code
+## 🚀 About Me
 
-💡 What I Do
-Build responsive websites.
-Develop frontend applications using React.js.
-Create backend applications using Node.js and PHP.
-Work with MySQL and MongoDB databases.
-Continuously learn and explore new technologies.
+- 💻 Passionate about Full Stack Development.
+- 🌱 Always learning new technologies.
+- 🔭 Interested in building real-world projects.
+- 🎯 Focused on writing clean and efficient code.
+- ⚡ Love exploring new tools and technologies.
 
-📌 My Goals
-Build amazing real-world projects.
-Improve my Full Stack Development skills.
-Contribute to open-source projects.
-Become a better developer every day.
+---
 
-📫 Connect With Me
-GitHub: https://github.com/rensivaghani07-lab
+## 🛠️ Technical Skills
 
-⭐ Thanks for visiting my GitHub profile!
+### 🌐 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python,php" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+### 🔧 Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 💻 My Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Backend:** Node.js, Python, PHP
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+
+---
+
+## 🎯 My Goals
+
+- Build professional web applications.
+- Improve my Full Stack Development skills.
+- Contribute to open-source projects.
+- Learn new programming technologies.
+- Create useful projects for real-world problems.
+
+---
+
+### ⭐ Thank You for Visiting My Profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
